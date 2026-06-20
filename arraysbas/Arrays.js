@@ -28,7 +28,7 @@ const cars = [
 }];
 
 
-
+// filter method
 
 // const shop_collection = cars.filter(y => y.price > 560000000 || y.model === "Mayback SUV")
 //                              .map(e => e.price)
@@ -50,6 +50,9 @@ const cars = [
 
 
 
+
+// object to array
+
 const newtheList ={test: 'one', score: 55};
 const newarry = Object.entries(newtheList);
 console.log(newarry);
@@ -58,7 +61,7 @@ for(let ki of Object.keys(newtheList)) {
   console.log(newtheList[ki]);
 }
 
-// ((a)=>  console.log("wow" + a.trimStart(" ") ))(" wanangwa ");
+// ((a)=>  console.log("wow" + a.trim(" ") ))(" wanangwa ");
 // console.log(cars);
 
 
